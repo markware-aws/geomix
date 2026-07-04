@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: geomix
+      POSTGRES_PASSWORD: geomix
+      POSTGRES_DB: geomix
+    ports:
+      - "5432:5432"
+    volumes:
+      - geomix_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geomix -d geomix"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    env_file:
+      - .env.docker
+    environment:
+      DATABASE_URL: postgresql://geomix:geomix@postgres:5432/geomix
+      DIRECT_URL: postgresql://geomix:geomix@postgres:5432/geomix
+      PORT: "4000"
+    volumes:
+      - ./src:/app/src
+      - ./scripts:/app/scripts
+      - ./prisma:/app/prisma
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  geomix_pgdata:

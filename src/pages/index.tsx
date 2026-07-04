@@ -59,6 +59,18 @@ const GAME_GROUPS: GameGroup[] = [
         glowColor: "rgba(139,92,246,0.2)",
         playColor: "text-violet-400",
       },
+      {
+        id: "greece-guess",
+        icon: "📸",
+        title: "GeoGuessr Ελλάδας",
+        desc: "Δες μια φωτογραφία και μάντεψε πού βρίσκεται στην Ελλάδα. 5, 10 ή 20 γύροι με leaderboard!",
+        route: "/quiz/greece-guess",
+        available: true,
+        color: "from-emerald-600/20 to-emerald-800/10",
+        borderColor: "border-emerald-500/30 hover:border-emerald-400/60",
+        glowColor: "rgba(16,185,129,0.2)",
+        playColor: "text-emerald-400",
+      },
     ],
   },
   {
@@ -502,7 +514,6 @@ export default function LandingPage() {
           <footer className="mt-16 border-t border-slate-800/60 pt-8 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600 w-full">
             <span>© {new Date().getFullYear()} GeoMix · {t("footer.tagline")}</span>
             <div className="flex flex-wrap gap-4">
-              <Link href="/learn" className="hover:text-slate-400 transition-colors">{t("nav.learn")}</Link>
               <Link href="/about" className="hover:text-slate-400 transition-colors">{t("landing.about")}</Link>
               <Link href="/contact" className="hover:text-slate-400 transition-colors">{t("landing.contact")}</Link>
               <Link href="/privacy-policy" className="hover:text-slate-400 transition-colors">{t("footer.privacy")}</Link>
