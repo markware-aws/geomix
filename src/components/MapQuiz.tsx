@@ -68,7 +68,7 @@ const COLOR = {
 export default function MapQuiz({
   geojson,
   questions,
-  title = "GeoMix — Ελλάδα",
+  title = "GeoMix - Ελλάδα",
   flag = "🇬🇷",
   accentColor = "blue",
   projection: projectionType = "naturalEarth",

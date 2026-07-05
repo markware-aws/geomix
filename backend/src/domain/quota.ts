@@ -14,7 +14,7 @@ export function startOfCurrentMonthUtc(now = new Date()): Date {
   const year = Number(parts.find((p) => p.type === "year")!.value);
   const month = Number(parts.find((p) => p.type === "month")!.value);
 
-  // Midnight on the 1st in Athens — approximate via offset lookup
+  // Midnight on the 1st in Athens - approximate via offset lookup
   const probe = new Date(Date.UTC(year, month - 1, 1, 12, 0, 0));
   const athensNoon = new Intl.DateTimeFormat("en-US", {
     timeZone: QUOTA_TIMEZONE,

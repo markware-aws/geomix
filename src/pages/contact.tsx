@@ -25,9 +25,9 @@ export default function ContactPage() {
   return (
     <>
       <Head>
-        <title>{t(`${k}.title`)} — GeoMix</title>
+        <title>{t(`${k}.title`)} - GeoMix</title>
         <meta name="description" content={t(`${k}.intro`)} />
-        <meta property="og:title" content={`${t(`${k}.title`)} — GeoMix`} />
+        <meta property="og:title" content={`${t(`${k}.title`)} - GeoMix`} />
         <meta property="og:description" content={t(`${k}.intro`)} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content={t("common.og_locale")} />

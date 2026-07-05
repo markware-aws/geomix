@@ -7,7 +7,7 @@ export default function GreeceGuessPage() {
   return (
     <>
       <Head>
-        <title>GeoGuessr Ελλάδας — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>GeoGuessr Ελλάδας - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta
           name="description"
           content="Μάντεψε πού βρίσκεται κάθε φωτογραφία στην Ελλάδα. Παίξε με 5, 10 ή 20 γύρους και ανέβα στο leaderboard!"
@@ -16,7 +16,7 @@ export default function GreeceGuessPage() {
           name="keywords"
           content="geoguessr ελλάδα, κουίζ γεωγραφίας, ελλάδα, φωτογραφίες, χάρτης, leaderboard, εκπαιδευτικό παιχνίδι"
         />
-        <meta property="og:title" content="GeoGuessr Ελλάδας — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="GeoGuessr Ελλάδας - Κουίζ Γεωγραφίας | GeoMix" />
         <meta
           property="og:description"
           content="Μάντεψε πού βρίσκεται κάθε φωτογραφία στην Ελλάδα. Διαδραστικό παιχνίδι γεωγραφίας με leaderboard."

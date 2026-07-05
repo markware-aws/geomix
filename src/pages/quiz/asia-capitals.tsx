@@ -45,10 +45,10 @@ export default function AsiaCapitalsQuizPage() {
   return (
     <>
       <Head>
-        <title>Πρωτεύουσες Ασίας — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Πρωτεύουσες Ασίας - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Ξέρεις σε ποια χώρα βρίσκεται το Τόκιο ή η Βαγδάτη; Βρες τις πρωτεύουσες των ασιατικών χωρών στον χάρτη." />
         <meta name="keywords" content="πρωτεύουσες ασίας, κουίζ ασίας, ασιατικές πρωτεύουσες, γεωγραφία ασίας, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Πρωτεύουσες Ασίας — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Πρωτεύουσες Ασίας - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις πρωτεύουσες των ασιατικών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function AsiaCapitalsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Πρωτεύουσες Ασίας"
+        title="GeoMix - Πρωτεύουσες Ασίας"
         flag="🏛️"
         accentColor="indigo"
         projection="mercator"

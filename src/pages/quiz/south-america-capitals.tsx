@@ -45,10 +45,10 @@ export default function SouthAmericaCapitalsQuizPage() {
   return (
     <>
       <Head>
-        <title>Πρωτεύουσες Νότιας Αμερικής — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Πρωτεύουσες Νότιας Αμερικής - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Ξέρεις σε ποια χώρα βρίσκεται το Μπουένος Άιρες ή η Μπραζίλια; Βρες τις πρωτεύουσες της Νότιας Αμερικής στον χάρτη." />
         <meta name="keywords" content="πρωτεύουσες νότιας αμερικής, κουίζ νότιας αμερικής, γεωγραφία νότιας αμερικής, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Πρωτεύουσες Νότιας Αμερικής — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Πρωτεύουσες Νότιας Αμερικής - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις πρωτεύουσες της Νότιας Αμερικής στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function SouthAmericaCapitalsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Πρωτεύουσες Νότιας Αμερικής"
+        title="GeoMix - Πρωτεύουσες Νότιας Αμερικής"
         flag="🏛️"
         accentColor="teal"
       />

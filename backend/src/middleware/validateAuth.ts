@@ -40,7 +40,7 @@ export async function optionalAuth(
       email: data.user.email,
     };
   } catch {
-    // Invalid token — treat as guest
+    // Invalid token - treat as guest
   }
   next();
 }

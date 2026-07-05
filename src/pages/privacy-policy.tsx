@@ -12,9 +12,9 @@ export default function PrivacyPolicyPage() {
   return (
     <>
       <Head>
-        <title>{t(`${k}.title`)} — GeoMix</title>
+        <title>{t(`${k}.title`)} - GeoMix</title>
         <meta name="description" content={t(`${k}.s1_body`).slice(0, 155)} />
-        <meta property="og:title" content={`${t(`${k}.title`)} — GeoMix`} />
+        <meta property="og:title" content={`${t(`${k}.title`)} - GeoMix`} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content={t("common.og_locale")} />
         <link rel="canonical" href="https://geomix.gr/privacy-policy" />

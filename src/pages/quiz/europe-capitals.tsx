@@ -45,10 +45,10 @@ export default function EuropeCapitalsQuizPage() {
   return (
     <>
       <Head>
-        <title>Πρωτεύουσες Ευρώπης — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Πρωτεύουσες Ευρώπης - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Ξέρεις σε ποια χώρα βρίσκεται η Βιέννη ή η Μπρατισλάβα; Βρες τις πρωτεύουσες των ευρωπαϊκών χωρών στον χάρτη." />
         <meta name="keywords" content="πρωτεύουσες ευρώπης, κουίζ πρωτευουσών, γεωγραφία ευρώπης, ευρωπαϊκές πρωτεύουσες, εκπαιδευτικό παιχνίδι, βιέννη, παρίσι, βερολίνο" />
-        <meta property="og:title" content="Πρωτεύουσες Ευρώπης — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Πρωτεύουσες Ευρώπης - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις πρωτεύουσες των ευρωπαϊκών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function EuropeCapitalsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Πρωτεύουσες Ευρώπης"
+        title="GeoMix - Πρωτεύουσες Ευρώπης"
         flag="🏛️"
         accentColor="blue"
         projection="mercator"

@@ -357,7 +357,7 @@ export default function LandingPage() {
   return (
     <>
       <Head>
-        <title>GeoMix — Μάθε τη Γεωγραφία της Ελλάδας και της Ευρώπης</title>
+        <title>GeoMix - Μάθε τη Γεωγραφία της Ελλάδας και της Ευρώπης</title>
         <meta
           name="description"
           content="Δωρεάν διαδραστικό κουίζ γεωγραφίας για μαθητές. Μάθε τις περιφέρειες και τους νομούς της Ελλάδας, τις χώρες και τις πρωτεύουσες της Ευρώπης με διασκεδαστικό τρόπο."
@@ -369,7 +369,7 @@ export default function LandingPage() {
         <meta name="robots" content="index, follow" />
         <meta
           property="og:title"
-          content="GeoMix — Μάθε τη Γεωγραφία της Ελλάδας και της Ευρώπης"
+          content="GeoMix - Μάθε τη Γεωγραφία της Ελλάδας και της Ευρώπης"
         />
         <meta
           property="og:description"

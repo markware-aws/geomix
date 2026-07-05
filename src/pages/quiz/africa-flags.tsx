@@ -45,10 +45,10 @@ export default function AfricaFlagsQuizPage() {
   return (
     <>
       <Head>
-        <title>Σημαίες Αφρικής — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Σημαίες Αφρικής - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τη χώρα από τη σημαία της! Κουίζ με τις σημαίες όλων των αφρικανικών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta name="keywords" content="σημαίες αφρικής, κουίζ σημαιών αφρικής, αφρικανικές σημαίες, γεωγραφία αφρικής, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Σημαίες Αφρικής — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Σημαίες Αφρικής - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τη χώρα από τη σημαία της! Δωρεάν διαδραστικό κουίζ σημαιών Αφρικής." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function AfricaFlagsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Σημαίες Αφρικής"
+        title="GeoMix - Σημαίες Αφρικής"
         flag="🚩"
         accentColor="red"
         projection="mercator"

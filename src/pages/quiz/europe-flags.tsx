@@ -45,10 +45,10 @@ export default function EuropeFlagsQuizPage() {
   return (
     <>
       <Head>
-        <title>Σημαίες Ευρώπης — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Σημαίες Ευρώπης - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τη χώρα από τη σημαία της! Κουίζ με τις σημαίες όλων των ευρωπαϊκών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta name="keywords" content="σημαίες ευρώπης, κουίζ σημαιών, σημαίες χωρών, γεωγραφία ευρώπης, εκπαιδευτικό παιχνίδι, ευρωπαϊκές σημαίες" />
-        <meta property="og:title" content="Σημαίες Ευρώπης — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Σημαίες Ευρώπης - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τη χώρα από τη σημαία της! Δωρεάν διαδραστικό κουίζ σημαιών Ευρώπης." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function EuropeFlagsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Σημαίες Ευρώπης"
+        title="GeoMix - Σημαίες Ευρώπης"
         flag="🚩"
         accentColor="yellow"
         projection="mercator"

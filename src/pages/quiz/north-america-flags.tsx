@@ -45,10 +45,10 @@ export default function NorthAmericaFlagsQuizPage() {
   return (
     <>
       <Head>
-        <title>Σημαίες Βόρειας Αμερικής — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Σημαίες Βόρειας Αμερικής - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τη χώρα από τη σημαία της! Κουίζ με τις σημαίες όλων των χωρών της Βόρειας Αμερικής. Δωρεάν και διαδραστικό." />
         <meta name="keywords" content="σημαίες βόρειας αμερικής, κουίζ σημαιών, βόρεια αμερική, γεωγραφία, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Σημαίες Βόρειας Αμερικής — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Σημαίες Βόρειας Αμερικής - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τη χώρα από τη σημαία της! Δωρεάν διαδραστικό κουίζ σημαιών Βόρειας Αμερικής." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function NorthAmericaFlagsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Σημαίες Βόρειας Αμερικής"
+        title="GeoMix - Σημαίες Βόρειας Αμερικής"
         flag="🚩"
         accentColor="orange"
       />

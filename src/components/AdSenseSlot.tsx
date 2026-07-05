@@ -26,7 +26,7 @@ export function AdSenseSlot({ slot, format = "auto", className }: AdSenseSlotPro
   }, [clientId]);
 
   if (!clientId) {
-    // Dev placeholder — remove in production once AdSense is configured
+    // Dev placeholder - remove in production once AdSense is configured
     return (
       <div className={`flex items-center justify-center border border-dashed border-slate-600 rounded-lg text-slate-500 text-xs ${className}`}>
         Διαφήμιση (AdSense)
