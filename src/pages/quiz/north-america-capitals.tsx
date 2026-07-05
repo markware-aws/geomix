@@ -45,10 +45,10 @@ export default function NorthAmericaCapitalsQuizPage() {
   return (
     <>
       <Head>
-        <title>Πρωτεύουσες Βόρειας Αμερικής — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Πρωτεύουσες Βόρειας Αμερικής - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Ξέρεις σε ποια χώρα βρίσκεται η Αβάνα ή το Σαν Χοσέ; Βρες τις πρωτεύουσες της Βόρειας Αμερικής στον χάρτη." />
         <meta name="keywords" content="πρωτεύουσες βόρειας αμερικής, κουίζ βόρειας αμερικής, γεωγραφία βόρειας αμερικής, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Πρωτεύουσες Βόρειας Αμερικής — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Πρωτεύουσες Βόρειας Αμερικής - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις πρωτεύουσες της Βόρειας Αμερικής στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function NorthAmericaCapitalsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Πρωτεύουσες Βόρειας Αμερικής"
+        title="GeoMix - Πρωτεύουσες Βόρειας Αμερικής"
         flag="🏛️"
         accentColor="violet"
       />

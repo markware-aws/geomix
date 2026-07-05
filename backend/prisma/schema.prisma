@@ -1,0 +1,91 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum GameStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+
+model User {
+  id           String        @id @default(cuid())
+  supabaseId   String        @unique @map("supabase_id")
+  displayName  String        @map("display_name")
+  createdAt    DateTime      @default(now()) @map("created_at")
+  games        Game[]
+  guestSession GuestSession?
+
+  @@map("users")
+}
+
+model GuestSession {
+  id           String   @id @default(cuid())
+  displayName  String   @map("display_name")
+  createdAt    DateTime @default(now()) @map("created_at")
+  linkedUserId String?  @unique @map("linked_user_id")
+  linkedUser   User?    @relation(fields: [linkedUserId], references: [id])
+  games        Game[]
+
+  @@map("guest_sessions")
+}
+
+model Location {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  latitude  Float
+  longitude Float
+  heading   Float    @default(0)
+  pitch     Float    @default(0)
+  panoId    String?  @map("pano_id")
+  labelEl   String?  @map("label_el")
+  labelEn   String?  @map("label_en")
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at")
+  rounds    Round[]
+
+  @@map("locations")
+}
+
+model Game {
+  id                  String        @id @default(cuid())
+  roundCount          Int           @map("round_count")
+  status              GameStatus    @default(IN_PROGRESS)
+  totalScore          Int           @default(0) @map("total_score")
+  totalDistanceMeters Float         @default(0) @map("total_distance_meters")
+  displayName         String        @map("display_name")
+  userId              String?       @map("user_id")
+  guestSessionId      String?       @map("guest_session_id")
+  startedAt           DateTime      @default(now()) @map("started_at")
+  completedAt         DateTime?     @map("completed_at")
+  user                User?         @relation(fields: [userId], references: [id])
+  guestSession        GuestSession? @relation(fields: [guestSessionId], references: [id])
+  rounds              Round[]
+
+  @@index([status, roundCount, totalScore(sort: Desc)])
+  @@index([userId, startedAt])
+  @@map("games")
+}
+
+model Round {
+  id             String    @id @default(cuid())
+  gameId         String    @map("game_id")
+  locationId     String    @map("location_id")
+  roundNumber    Int       @map("round_number")
+  guessLat       Float?    @map("guess_lat")
+  guessLng       Float?    @map("guess_lng")
+  distanceMeters Float?    @map("distance_meters")
+  score          Int?
+  answeredAt     DateTime? @map("answered_at")
+  game           Game      @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  location       Location  @relation(fields: [locationId], references: [id])
+
+  @@unique([gameId, roundNumber])
+  @@map("rounds")
+}

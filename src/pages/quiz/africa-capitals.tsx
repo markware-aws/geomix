@@ -45,10 +45,10 @@ export default function AfricaCapitalsQuizPage() {
   return (
     <>
       <Head>
-        <title>Πρωτεύουσες Αφρικής — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Πρωτεύουσες Αφρικής - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Ξέρεις σε ποια χώρα βρίσκεται το Ναϊρόμπι ή το Κάιρο; Βρες τις πρωτεύουσες των αφρικανικών χωρών στον χάρτη." />
         <meta name="keywords" content="πρωτεύουσες αφρικής, κουίζ αφρικής, αφρικανικές πρωτεύουσες, γεωγραφία αφρικής, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Πρωτεύουσες Αφρικής — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Πρωτεύουσες Αφρικής - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις πρωτεύουσες των αφρικανικών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function AfricaCapitalsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Πρωτεύουσες Αφρικής"
+        title="GeoMix - Πρωτεύουσες Αφρικής"
         flag="🏛️"
         accentColor="orange"
         projection="mercator"

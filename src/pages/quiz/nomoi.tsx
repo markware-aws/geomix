@@ -45,10 +45,10 @@ export default function NomoiQuizPage() {
   return (
     <>
       <Head>
-        <title>Νομοί Ελλάδας — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Νομοί Ελλάδας - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τους νομούς της Ελλάδας στον χάρτη. Δοκιμασία για προχωρημένους με δεκάδες νομούς από τη Θράκη ως την Κρήτη." />
         <meta name="keywords" content="νομοί ελλάδας, κουίζ νομών, γεωγραφία ελλάδας, νομός, εκπαιδευτικό παιχνίδι, διαδραστικός χάρτης" />
-        <meta property="og:title" content="Νομοί Ελλάδας — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Νομοί Ελλάδας - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τους νομούς της Ελλάδας στον χάρτη. Δοκιμασία για προχωρημένους." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function NomoiQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Νομοί"
+        title="GeoMix - Νομοί"
         accentColor="violet"
       />
     </>

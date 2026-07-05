@@ -1,0 +1,54 @@
+service: geomix-api
+
+# Prefer AWS CLI provisioning (Lambda Function URL + CloudFront).
+# See docs/api-deployment.md and: npm run aws:provision
+
+provider:
+  name: aws
+  runtime: nodejs20.x
+  region: ${opt:region, 'eu-central-1'}
+  stage: ${opt:stage, 'prod'}
+  environment:
+    DATABASE_URL: ${env:DATABASE_URL}
+    DIRECT_URL: ${env:DIRECT_URL}
+    S3_BUCKET: ${env:S3_BUCKET}
+    SUPABASE_URL: ${env:SUPABASE_URL, ''}
+    SUPABASE_ANON_KEY: ${env:SUPABASE_ANON_KEY, ''}
+    SUPABASE_JWT_SECRET: ${env:SUPABASE_JWT_SECRET, ''}
+    CORS_ORIGIN: ${env:CORS_ORIGIN, 'https://geomix.gr'}
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - s3:GetObject
+          Resource: arn:aws:s3:::${env:S3_BUCKET}/*
+
+functions:
+  api:
+    handler: dist/handler.handler
+    timeout: 30
+    memorySize: 512
+    url:
+      cors:
+        allowedOrigins:
+          - https://geomix.gr
+          - http://localhost:3000
+        allowedMethods:
+          - GET
+          - POST
+          - OPTIONS
+        allowedHeaders:
+          - content-type
+          - authorization
+
+package:
+  patterns:
+    - dist/**
+    - node_modules/**
+    - prisma/schema.prisma
+    - '!node_modules/.prisma/client/libquery_engine-*'
+    - node_modules/.prisma/client/libquery_engine-rhel-openssl-3.0.x.so.node
+    - node_modules/@prisma/client/**
+
+plugins: []

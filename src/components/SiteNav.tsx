@@ -18,9 +18,6 @@ export default function SiteNav() {
           <Link href="/" className={`hover:text-slate-200 transition-colors ${router.pathname === "/" ? "text-slate-200" : ""}`}>
             {t("nav.home")}
           </Link>
-          <Link href="/learn" className={`hover:text-slate-200 transition-colors ${router.pathname.startsWith("/learn") ? "text-slate-200" : ""}`}>
-            {t("nav.learn")}
-          </Link>
           <Link href="/about" className={`hover:text-slate-200 transition-colors ${router.pathname === "/about" ? "text-slate-200" : ""}`}>
             {t("nav.about")}
           </Link>

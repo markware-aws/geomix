@@ -12,7 +12,7 @@ export interface Question {
   type: string;
   prompt: string;
   prompt_en?: string;
-  /** English entity name — country, capital, or region depending on quiz type */
+  /** English entity name - country, capital, or region depending on quiz type */
   name?: string;
   answer: string;
   image_url?: string;

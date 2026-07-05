@@ -45,10 +45,10 @@ export default function AsiaFlagsQuizPage() {
   return (
     <>
       <Head>
-        <title>Σημαίες Ασίας — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Σημαίες Ασίας - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τη χώρα από τη σημαία της! Κουίζ με τις σημαίες όλων των ασιατικών χωρών στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta name="keywords" content="σημαίες ασίας, κουίζ σημαιών ασίας, ασιατικές σημαίες, γεωγραφία ασίας, εκπαιδευτικό παιχνίδι" />
-        <meta property="og:title" content="Σημαίες Ασίας — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Σημαίες Ασίας - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τη χώρα από τη σημαία της! Δωρεάν διαδραστικό κουίζ σημαιών Ασίας." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />
@@ -57,7 +57,7 @@ export default function AsiaFlagsQuizPage() {
       <MapQuiz
         geojson={geojson}
         questions={quizData.questions}
-        title="GeoMix — Σημαίες Ασίας"
+        title="GeoMix - Σημαίες Ασίας"
         flag="🚩"
         accentColor="rose"
         projection="mercator"

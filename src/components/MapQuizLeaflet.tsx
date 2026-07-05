@@ -1,5 +1,5 @@
 /**
- * MapQuizLeaflet — Leaflet-based map quiz component (dormant / not used in production).
+ * MapQuizLeaflet - Leaflet-based map quiz component (dormant / not used in production).
  *
  * Kept for future use cases that require real tile layers, such as:
  *  - A GeoGuesser-style game (satellite / street-view imagery)
@@ -8,9 +8,9 @@
  * Usage: wrap with next/dynamic({ ssr: false }) in the page file.
  *
  * Notes (from CLAUDE.md):
- *  - Import Leaflet at the top level here (not dynamically) — SSR is already
+ *  - Import Leaflet at the top level here (not dynamically) - SSR is already
  *    disabled at the page level via next/dynamic.
- *  - Do NOT use preferCanvas: true — the Canvas renderer fires async draws
+ *  - Do NOT use preferCanvas: true - the Canvas renderer fires async draws
  *    after map.remove(), causing a clearRect crash on unmount. SVG is safe.
  *  - zoomSnap: 0 is required so fitBounds picks an exact fractional zoom.
  *  - Guard against double-init in Strict Mode via _leaflet_id check.
@@ -88,7 +88,7 @@ const ACCENT: Record<AccentColor, { bar: string; btn: string }> = {
 export default function MapQuizLeaflet({
   geojson,
   questions,
-  title = "GeoMix — Ελλάδα",
+  title = "GeoMix - Ελλάδα",
   flag = "🇬🇷",
   accentColor = "blue",
 }: MapQuizLeafletProps) {
@@ -198,7 +198,7 @@ export default function MapQuizLeaflet({
     }
   };
 
-  // Init map once — guard against double-init in React Strict Mode
+  // Init map once - guard against double-init in React Strict Mode
   useEffect(() => {
     if (!mapContainerRef.current) return;
     if ((mapContainerRef.current as unknown as Record<string, unknown>)._leaflet_id) return;
@@ -310,7 +310,7 @@ export default function MapQuizLeaflet({
     geoLayerRef.current = layer;
 
     // If the ResizeObserver already fired before this layer was ready,
-    // containerSize won't change again — so fit explicitly now.
+    // containerSize won't change again - so fit explicitly now.
     const { width, height } = containerSizeRef.current;
     if (width > 0 && height > 0) {
       setTimeout(() => doFit(width, height), 100);
@@ -586,7 +586,7 @@ export default function MapQuizLeaflet({
                     </div>
                   )}
 
-                  {/* Auto-advance bar — click to skip */}
+                  {/* Auto-advance bar - click to skip */}
                   <button
                     onClick={handleNext}
                     className="relative w-full h-8 rounded-lg overflow-hidden bg-slate-700/60 hover:bg-slate-700 transition-colors group"

@@ -1,0 +1,45 @@
+{
+  "name": "geomix-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/local.ts",
+    "build": "tsc",
+    "start": "node dist/local.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "seed:locations": "tsx scripts/seed-locations.ts",
+    "deploy": "npm run build && serverless deploy",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "docker:seed": "docker compose exec api npm run seed:locations",
+    "aws:provision": "bash scripts/aws/provision.sh all",
+    "aws:deploy": "bash scripts/aws/deploy-lambda.sh",
+    "aws:cloudfront-info": "bash scripts/aws/print-cloudfront-config.sh",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.750.0",
+    "@aws-sdk/s3-request-presigner": "^3.750.0",
+    "@prisma/client": "^6.5.0",
+    "@supabase/supabase-js": "^2.49.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "serverless-http": "^3.2.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20",
+    "@types/supertest": "^6.0.2",
+    "prisma": "^6.5.0",
+    "serverless": "^4.9.0",
+    "supertest": "^7.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5",
+    "vitest": "^3.0.9"
+  }
+}

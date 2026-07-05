@@ -1,40 +1,156 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# GeoMix
 
-## Getting Started
+**GeoMix** is a free, interactive geography quiz platform focused on Greece and the world. Built with Next.js and Leaflet, it offers map-based quizzes for Greek peripheries and regional units (νομοί), plus continent-wide modes for countries, capitals, flags, and reverse guessing.
 
-First, run the development server:
+Live at **[geomix.gr](https://geomix.gr)**
+
+---
+
+## Screenshots
+
+### Landing page
+
+Choose from Greece and continent quiz modes - regions, nomoi, countries, capitals, flags, and reverse mode.
+
+![GeoMix landing page - quiz game selection](docs/screenshots/landing.png)
+
+### Νομοί quiz
+
+Click the map to find the correct regional unit. Includes quiz and explore modes.
+
+![Nomoi quiz - find the regional unit Arta on the map](docs/screenshots/nomoi-quiz.png)
+
+### Reverse mode (Europe)
+
+A highlighted country appears on the map - pick the correct name from four options.
+
+![Europe reverse mode - identify Luxembourg on the map](docs/screenshots/europe-reverse.png)
+
+---
+
+## Features
+
+| Mode | Description |
+|------|-------------|
+| **Περιφέρειες** | Locate Greece's 13 peripheries on the map |
+| **Νομοί** | Find all 54 regional units (νομοί) |
+| **GeoGuessr Ελλάδας** | Google Street View + guess on a Leaflet map; leaderboard, 5/10/20 rounds |
+| **Countries** | Map quizzes for Europe, Asia, Africa, North & South America |
+| **Capitals** | Match capitals to countries |
+| **Flags** | Identify countries from their flags |
+| **Reverse** | See a highlighted region - pick the correct name or flag |
+| **Explore** | Free-browse mode on Greece maps (no scoring) |
+
+- Greek UI with English toggle (i18next)
+- Mobile-friendly Leaflet maps with fractional zoom (`zoomSnap: 0`)
+- Static export - fast hosting on any CDN
+- Optional Supabase auth for Greece GeoGuessr (3 game starts per month)
+
+---
+
+## Tech stack
+
+**Frontend** (`/`)
+
+- Next.js 16 (Pages Router, static export)
+- React 19, Tailwind CSS 4, Framer Motion
+- Leaflet / react-leaflet, d3-geo
+- Google Maps JS API (Street View for GeoGuessr)
+
+**Backend** (`/backend`) - Greece GeoGuessr only
+
+- Express + serverless-http (AWS Lambda Function URL)
+- Prisma + PostGIS (Supabase Postgres)
+- Supabase JWT auth
+- Deployed via CloudFront
+
+---
+
+## Getting started
+
+### Frontend
 
 ```bash
+npm install
+cp .env.example .env.local   # optional - only needed for GeoGuessr
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Map quizzes work without any env vars.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+### Backend (Greece GeoGuessr)
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+```bash
+cd backend
+npm install
+cp .env.example .env
+npm run docker:up              # PostGIS + API on :4000
+npm run docker:seed            # seed Street View locations
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+Set in the root `.env.local`:
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+NEXT_PUBLIC_SUPABASE_URL=...
+NEXT_PUBLIC_SUPABASE_ANON_KEY=...
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=...
+```
 
-## Learn More
+### Build & test
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+# Frontend
+npm run build
+npm test
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+# Backend
+cd backend && npm run build && npm test
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+CI runs both on every push/PR to `main` (`.github/workflows/ci.yml`).
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+```
+├── src/
+│   ├── pages/           # Next.js pages (quiz routes, landing)
+│   ├── components/      # MapQuiz, GeoGuessGame, UI
+│   └── lib/             # i18n, API client, data loaders
+├── public/
+│   ├── data/            # GeoJSON + questions JSON
+│   └── locales/         # el.json, en.json
+├── backend/
+│   ├── src/             # Express app, services, routes
+│   ├── prisma/          # Schema + PostGIS migrations
+│   └── scripts/         # Location seed, AWS deploy
+├── scripts/             # Python data pipeline (Natural Earth, GADM, …)
+└── docs/
+    ├── screenshots/     # README images
+    ├── api-deployment.md
+    └── projections.md
+```
+
+---
+
+## Data pipeline
+
+GeoJSON boundaries and question files are generated offline:
+
+- **Peripheries** - Natural Earth 10m → `scripts/extract_regions.py` → `public/data/greece-regions.geojson`
+- **Νομοί** - click_that_hood → `scripts/fetch_click_that_hood.py` → `public/data/greece-nomoi.geojson`
+- **Continents** - `scripts/fetch_*.py` per region
+
+GeoJSON feature IDs must match answer values in the questions JSON - mismatches cause silent wrong-answer bugs.
+
+---
+
+## Deploy
+
+| Component | Method |
+|-----------|--------|
+| Frontend | Static export → S3/CloudFront (`npm run build`, `scripts/deploy_frontend.sh`) |
+| API | Lambda Function URL + CloudFront - [docs/api-deployment.md](docs/api-deployment.md) |
+| Database | Supabase Postgres with PostGIS extension |

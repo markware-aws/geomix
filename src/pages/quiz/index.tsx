@@ -42,10 +42,10 @@ export default function QuizPage() {
   return (
     <>
       <Head>
-        <title>Περιφέρειες Ελλάδας — Κουίζ Γεωγραφίας | GeoMix</title>
+        <title>Περιφέρειες Ελλάδας - Κουίζ Γεωγραφίας | GeoMix</title>
         <meta name="description" content="Βρες τις 13 περιφέρειες της Ελλάδας στον χάρτη. Δωρεάν διαδραστικό κουίζ γεωγραφίας για μαθητές δημοτικού, γυμνασίου και λυκείου." />
         <meta name="keywords" content="περιφέρειες ελλάδας, κουίζ περιφερειών, γεωγραφία ελλάδας, εκπαιδευτικό κουίζ, διαδραστικός χάρτης ελλάδας" />
-        <meta property="og:title" content="Περιφέρειες Ελλάδας — Κουίζ Γεωγραφίας | GeoMix" />
+        <meta property="og:title" content="Περιφέρειες Ελλάδας - Κουίζ Γεωγραφίας | GeoMix" />
         <meta property="og:description" content="Βρες τις 13 περιφέρειες της Ελλάδας στον χάρτη. Δωρεάν και διαδραστικό." />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="el_GR" />

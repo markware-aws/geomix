@@ -1,7 +1,6 @@
 {
   "nav": {
     "home": "Home",
-    "learn": "Learn Geography",
     "about": "About"
   },
   "home": {
@@ -40,26 +39,6 @@
     "which_flag": "Which flag belongs to the highlighted country?",
     "which_country": "Which country is highlighted on the map?"
   },
-  "learn": {
-    "title": "Learn Geography",
-    "subtitle": "Educational guides for every continent — countries, capitals, flags and geographic facts. Read first, then try the quiz!",
-    "read": "Read →",
-    "go_to_quiz": "🎯 Go to quiz",
-    "countries_capitals": "Countries & Capitals",
-    "interesting_facts": "Interesting Facts",
-    "try_quiz": "Test your knowledge!",
-    "geography_intro": "Geographic Introduction",
-    "articles": {
-      "greece": { "title": "Geography of Greece", "desc": "Regions, prefectures, geographic features and major cities of Greece." },
-      "europe": { "title": "Europe", "desc": "All 44 countries of Europe, their capitals and key geographic facts." },
-      "asia": { "title": "Asia", "desc": "The largest continent — 45 countries, capitals and geographic highlights." },
-      "africa": { "title": "Africa", "desc": "The continent with the most countries — 53 countries and their capitals." },
-      "north-america": { "title": "North America", "desc": "From Canada to Panama — 15 countries and their geographic features." },
-      "south-america": { "title": "South America", "desc": "Brazil, Argentina and 10 more countries — geography and capitals." },
-      "oceania": { "title": "Oceania", "desc": "Australia, New Zealand and the island nations of the Pacific Ocean." },
-      "antarctica": { "title": "Antarctica", "desc": "The continent without countries — territorial claims, research stations and geographic records." }
-    }
-  },
   "footer": {
     "tagline": "Free educational geography platform",
     "privacy": "Privacy Policy",
@@ -75,28 +54,98 @@
     "about": "About"
   },
   "games": {
-    "peripheries": { "title": "Regions", "desc": "Find the regions of Greece on the map. Great for beginners." },
-    "nomoi": { "title": "Prefectures", "desc": "Find the prefectures of Greece on the map. A challenge for advanced players." },
-    "europe": { "title": "Europe", "desc": "Find the countries of Europe on the map. From Portugal to Turkey." },
-    "europe-capitals": { "title": "European Capitals", "desc": "Do you know which country Vienna or Bratislava is in? Find out!" },
-    "europe-flags": { "title": "European Flags", "desc": "Find the country from its flag. Do you know all European flags?" },
-    "europe-reverse": { "title": "Reverse Mode", "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options." },
-    "asia": { "title": "Asia", "desc": "Find the countries of Asia on the map. From Japan to Turkey." },
-    "asia-capitals": { "title": "Asian Capitals", "desc": "Do you know which country Tokyo or Baghdad is in? Find out!" },
-    "asia-flags": { "title": "Asian Flags", "desc": "Find the country from its flag. Do you know all Asian flags?" },
-    "asia-reverse": { "title": "Reverse Mode", "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options." },
-    "north-america": { "title": "North America", "desc": "Find the countries of North America on the map. From Canada to Panama." },
-    "north-america-capitals": { "title": "N. America Capitals", "desc": "Do you know which country Havana or San José is in? Find out!" },
-    "north-america-flags": { "title": "N. America Flags", "desc": "Find the country from its flag. Do you know all North American flags?" },
-    "north-america-reverse": { "title": "Reverse Mode", "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options." },
-    "south-america": { "title": "South America", "desc": "Find the countries of South America on the map. From Brazil to Argentina." },
-    "south-america-capitals": { "title": "S. America Capitals", "desc": "Do you know which country Buenos Aires or Brasília is in? Find out!" },
-    "south-america-flags": { "title": "S. America Flags", "desc": "Find the country from its flag. Do you know all South American flags?" },
-    "south-america-reverse": { "title": "Reverse Mode", "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options." },
-    "africa": { "title": "Africa", "desc": "Find the countries of Africa on the map. From Morocco to South Africa." },
-    "africa-capitals": { "title": "African Capitals", "desc": "Do you know which country Nairobi or Cairo is in? Find out!" },
-    "africa-flags": { "title": "African Flags", "desc": "Find the country from its flag. Do you know all African flags?" },
-    "africa-reverse": { "title": "Reverse Mode", "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options." }
+    "peripheries": {
+      "title": "Regions",
+      "desc": "Find the regions of Greece on the map. Great for beginners."
+    },
+    "nomoi": {
+      "title": "Prefectures",
+      "desc": "Find the prefectures of Greece on the map. A challenge for advanced players."
+    },
+    "greece-guess": {
+      "title": "Greece GeoGuessr",
+      "desc": "See a photo and guess where in Greece it was taken. Play 5, 10 or 20 rounds with a leaderboard!"
+    },
+    "europe": {
+      "title": "Europe",
+      "desc": "Find the countries of Europe on the map. From Portugal to Turkey."
+    },
+    "europe-capitals": {
+      "title": "European Capitals",
+      "desc": "Do you know which country Vienna or Bratislava is in? Find out!"
+    },
+    "europe-flags": {
+      "title": "European Flags",
+      "desc": "Find the country from its flag. Do you know all European flags?"
+    },
+    "europe-reverse": {
+      "title": "Reverse Mode",
+      "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options."
+    },
+    "asia": {
+      "title": "Asia",
+      "desc": "Find the countries of Asia on the map. From Japan to Turkey."
+    },
+    "asia-capitals": {
+      "title": "Asian Capitals",
+      "desc": "Do you know which country Tokyo or Baghdad is in? Find out!"
+    },
+    "asia-flags": {
+      "title": "Asian Flags",
+      "desc": "Find the country from its flag. Do you know all Asian flags?"
+    },
+    "asia-reverse": {
+      "title": "Reverse Mode",
+      "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options."
+    },
+    "north-america": {
+      "title": "North America",
+      "desc": "Find the countries of North America on the map. From Canada to Panama."
+    },
+    "north-america-capitals": {
+      "title": "N. America Capitals",
+      "desc": "Do you know which country Havana or San José is in? Find out!"
+    },
+    "north-america-flags": {
+      "title": "N. America Flags",
+      "desc": "Find the country from its flag. Do you know all North American flags?"
+    },
+    "north-america-reverse": {
+      "title": "Reverse Mode",
+      "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options."
+    },
+    "south-america": {
+      "title": "South America",
+      "desc": "Find the countries of South America on the map. From Brazil to Argentina."
+    },
+    "south-america-capitals": {
+      "title": "S. America Capitals",
+      "desc": "Do you know which country Buenos Aires or Brasília is in? Find out!"
+    },
+    "south-america-flags": {
+      "title": "S. America Flags",
+      "desc": "Find the country from its flag. Do you know all South American flags?"
+    },
+    "south-america-reverse": {
+      "title": "Reverse Mode",
+      "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options."
+    },
+    "africa": {
+      "title": "Africa",
+      "desc": "Find the countries of Africa on the map. From Morocco to South Africa."
+    },
+    "africa-capitals": {
+      "title": "African Capitals",
+      "desc": "Do you know which country Nairobi or Cairo is in? Find out!"
+    },
+    "africa-flags": {
+      "title": "African Flags",
+      "desc": "Find the country from its flag. Do you know all African flags?"
+    },
+    "africa-reverse": {
+      "title": "Reverse Mode",
+      "desc": "See a highlighted country on the map and choose the correct name or flag from 4 options."
+    }
   },
   "continents": {
     "greece": "Greece",
@@ -113,170 +162,6 @@
     "capitals": "Capitals",
     "flags": "Flags",
     "og_locale": "en_US"
-  },
-  "pages": {
-    "europe": {
-      "head_title": "Europe — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the 44 countries of Europe and their capitals. Geographic facts, Fun Facts and quiz links.",
-      "og_title": "Europe — Capitals & Geography | GeoMix",
-      "og_desc": "Complete guide to the 44 countries of Europe with capitals and geographic facts.",
-      "intro": "Europe consists of 44 sovereign states with a total population of about 748 million people and an area of 10.5 million km².",
-      "geo_p1": "Europe is the second smallest continent but the third most densely populated in the world. It stretches from the Atlantic Ocean in the west to the Ural Mountains in the east, and from the Arctic Ocean in the north to the Mediterranean Sea in the south.",
-      "geo_p2": "The major mountain ranges are the Alps (highest peak Mont Blanc at 4,808 m), the Pyrenees between Spain and France, the Carpathians in Central Europe, and the Caucasus on the southeastern border.",
-      "geo_p3": "The major rivers are the Volga (longest in Europe), the Rhine, the Danube (crossing 10 countries) and the Thames. Europe is home to some of the oldest and largest cities in the world: London, Paris, Rome and Moscow.",
-      "facts": [
-        "The Vatican (within Rome) is the smallest country in the world with an area of just 0.44 km².",
-        "Russia is the largest country in the world — its European part makes up about 40% of the continent.",
-        "The European Union has 27 member states and represents one of the largest economies in the world.",
-        "Norway, Iceland, Switzerland and Liechtenstein are not EU members but are closely linked to it.",
-        "The most populous city in Europe (outside Moscow) is London with over 9 million people."
-      ],
-      "quiz_subtitle": "Do you know all European countries on the map?"
-    },
-    "africa": {
-      "head_title": "Africa — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the 53 countries of Africa and their capitals. Geographic facts, Fun Facts and quiz links.",
-      "og_title": "Africa — Capitals & Geography | GeoMix",
-      "og_desc": "Complete guide to the 53 countries of Africa with capitals and geographic facts.",
-      "intro": "Africa is the second largest continent and has the most countries in the world — 54 in total. Area: 30.3 million km², population: about 1.4 billion.",
-      "geo_p1": "Africa stretches from the Mediterranean Sea in the north to the Cape of Good Hope in the south. It is divided into five subregions: North Africa (Maghreb + Egypt), West Africa, Central Africa, East Africa and Southern Africa.",
-      "geo_p2": "The world's largest desert, the Sahara (9.2 million km²), covers most of North Africa. The Nile, the world's longest river (6,650 km), rises in central Africa and flows into the Mediterranean. The Congo is the world's second largest river by discharge.",
-      "geo_p3": "Africa's highest mountain is Kilimanjaro in Tanzania (5,895 m). The Great Rift Valley crosses East Africa from north to south, hosting some of the world's largest lakes.",
-      "facts": [
-        "Africa is the fastest-growing continent by population — it is expected to reach 2.5 billion by 2050.",
-        "Nigeria is Africa's most populous country with over 220 million people.",
-        "Algeria is the largest country in Africa and the 10th largest in the world.",
-        "South Africa has 3 official capitals: Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial).",
-        "Ethiopia is one of the few African countries that was never colonised by a European power."
-      ],
-      "quiz_subtitle": "Do you know where every African country is on the map?"
-    },
-    "asia": {
-      "head_title": "Asia — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the countries of Asia and their capitals. The largest continent — from Japan to Turkey. Geography, facts and quiz.",
-      "og_title": "Asia — Capitals & Geography | GeoMix",
-      "og_desc": "Complete guide to the countries of Asia with capitals and geographic facts.",
-      "intro": "Asia is the largest continent in the world, both in area (44.5 million km²) and population (4.7 billion — over 60% of the world's population).",
-      "geo_p1": "Asia stretches from the Arctic Ocean in the north to the Indian Ocean in the south, and from the Ural River in the west to the Pacific Ocean in the east. It borders Europe to the west (together forming Eurasia) and Africa via the Suez Canal.",
-      "geo_p2": "Asia is home to the world's highest peak, Mount Everest (8,849 m) in the Himalayas, and also the lowest point on land, the Dead Sea (−430 m). The world's great rivers — the Ganges, Indus, Yangtze and Mekong — all originate here.",
-      "geo_p3": "Asia is divided into five subregions: East Asia (China, Japan, Korea), Southeast Asia (Thailand, Vietnam, etc.), South Asia (India, Pakistan), Central Asia and West Asia / the Middle East.",
-      "facts": [
-        "China and India are the two most populous countries in the world — together they are home to almost 3 billion people.",
-        "Russia, though mainly a European country, has the largest Asian territory — Siberia.",
-        "Japan consists of about 6,852 islands, of which the four main ones are Honshu, Hokkaido, Kyushu and Shikoku.",
-        "Kazakhstan is the largest landlocked country in the world.",
-        "Saudi Arabia has no permanent rivers — the country relies entirely on groundwater and desalination."
-      ],
-      "quiz_subtitle": "Do you know where every Asian country is on the map?"
-    },
-    "north_america": {
-      "head_title": "North America — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the countries of North America and their capitals. From Canada to Panama — geography, facts and quiz.",
-      "og_title": "North America — Capitals & Geography | GeoMix",
-      "og_desc": "Geography guide to the countries of North America with capitals and facts.",
-      "intro": "North America stretches from the Arctic Ocean in the north to Panama in the south. It includes 23 sovereign states with a total area of 24.7 million km² and a population of about 600 million.",
-      "geo_p1": "North America is geographically divided into three main areas: Canada and the USA (Anglophone North America), Mexico (Hispanic North America) and Central America with the Caribbean islands.",
-      "geo_p2": "The Rocky Mountains in the west and the Appalachians in the east are the main mountain ranges. The Mississippi–Missouri is the continent's largest river system. The Great Lakes on the US–Canada border form the world's largest collection of fresh water.",
-      "geo_p3": "Central America consists of 7 small countries between Mexico and Colombia. The Caribbean hosts dozens of islands, of which Cuba, Haiti/Dominican Republic, Jamaica and Puerto Rico are the largest.",
-      "facts": [
-        "Canada is the second largest country in the world by area but has a smaller population than California.",
-        "Mexico City is one of the largest metropolitan areas in the world with over 21 million people.",
-        "Costa Rica has had no army since 1948 — one of the few countries in the world without armed forces.",
-        "The Panama Canal, connecting the Atlantic and Pacific Oceans, opened in 1914 and is one of the world's most important shipping routes.",
-        "Haiti was the first country in the world to gain independence after a slave revolt, in 1804."
-      ],
-      "quiz_subtitle": "Do you know where every North American country is on the map?"
-    },
-    "south_america": {
-      "head_title": "South America — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the 12 countries of South America and their capitals. Amazon, Andes and the world's most impressive landscapes.",
-      "og_title": "South America — Capitals & Geography | GeoMix",
-      "og_desc": "Complete guide to the 12 countries of South America with capitals and geographic facts.",
-      "intro": "South America consists of 12 sovereign states with a total area of 17.8 million km² and a population of about 440 million. It is the fourth largest continent by area.",
-      "geo_p1": "South America is connected to North America via Panama. Along its western edge run the Andes, the world's longest mountain range (7,000 km), with the highest peak Aconcagua in Argentina (6,961 m) — the highest point outside Asia.",
-      "geo_p2": "The Amazon, the world's largest river by water volume, flows from the Andes to the Atlantic Ocean across Brazil. The Amazon rainforest — 'the lungs of the Earth' — covers about 5.5 million km².",
-      "geo_p3": "In the south, Patagonia is one of the most remote and sparsely populated regions in the world. Lake Titicaca, on the Peru–Bolivia border, is the world's highest navigable lake (3,812 m).",
-      "bolivia_note": "* Bolivia has two capitals: Sucre (constitutional) and La Paz (administrative).",
-      "facts": [
-        "Brazil is the largest country in South America and the 5th largest in the world — it occupies almost half the continent.",
-        "Argentina has the highest per capita beef consumption in the world.",
-        "Chile is the world's longest and narrowest country: 4,300 km long but only 350 km wide on average.",
-        "Buenos Aires, Argentina, is known as 'the Paris of South America' for its European architecture and culture.",
-        "Peru is home to Machu Picchu, an ancient Inca city and UNESCO World Heritage Site rediscovered by Westerners in 1911."
-      ],
-      "quiz_subtitle": "Do you know where every South American country is on the map?"
-    },
-    "greece": {
-      "head_title": "Geography of Greece — Regions, Prefectures & Cities | GeoMix",
-      "head_desc": "Learn the 13 regions and 74 prefectures of Greece. Capitals, geographic features and major cities.",
-      "og_title": "Geography of Greece — Regions & Prefectures | GeoMix",
-      "og_desc": "Guide to the 13 regions and 74 prefectures of Greece with capitals and geographic facts.",
-      "intro": "Greece is a country in southeastern Europe with an area of 131,957 km² and a population of about 10.7 million. The country is divided into 13 administrative regions and 74 prefectures.",
-      "geo_p1": "Greece is located at the southern tip of the Balkan Peninsula. It borders Bulgaria and Turkey to the northeast, North Macedonia to the north, and Albania to the northwest. It is washed by three seas: the Aegean Sea, the Ionian Sea and the Mediterranean Sea.",
-      "geo_p2": "A defining feature of Greek geography is its islands: the country has more than 6,000 islands, of which about 227 are inhabited. The largest islands are Crete, Euboea, Lesbos, Rhodes and Chios.",
-      "geo_p3": "The highest mountain in Greece is Olympus at 2,918 metres, while the longest river is the Aliakmon. Greece's coastline, including the islands, extends to 16,000 km — one of the longest in Europe.",
-      "regions_title": "The 13 Regions of Greece",
-      "regions_subtitle": "Since 2011 (Kallikratis Programme), Greece is divided into 13 regions. Each region has an elected regional governor and regional council.",
-      "cities_title": "Major Cities",
-      "cities_p1": "Athens is the capital and largest city of Greece, with a metropolitan population exceeding 3.5 million. It is one of the oldest continuously inhabited places in the world — its history spans 3,400 years.",
-      "cities_p2": "Thessaloniki, the second largest city, is the cultural and commercial centre of northern Greece. Other major cities include Patras (third largest), Heraklion (capital of Crete), Larissa (centre of Thessaly) and Ioannina (centre of Epirus).",
-      "facts": [
-        "Greece has the longest coastline in the Mediterranean and the 11th longest in the world.",
-        "The Greek alphabet is one of the oldest still in use today — it forms the basis of both the Latin and Cyrillic alphabets.",
-        "About 80% of Greece is covered by mountains or hills — it is one of the most mountainous countries in Europe.",
-        "Greece hosted the first modern Olympic Games in 1896 in Athens.",
-        "Mount Athos (Athos) in Chalkidiki is an autonomous monastic community and a UNESCO World Heritage Site."
-      ],
-      "quiz_subtitle": "Now that you've read about Greek geography, are you ready for the quiz?"
-    },
-    "oceania": {
-      "head_title": "Oceania — Capitals & Geography | GeoMix",
-      "head_desc": "Learn the countries of Oceania and their capitals. Australia, New Zealand and the island nations of the Pacific.",
-      "og_title": "Oceania — Capitals & Geography | GeoMix",
-      "og_desc": "Complete guide to the countries of Oceania with capitals and geographic facts.",
-      "intro": "Oceania includes Australia, New Zealand, Papua New Guinea and dozens of island nations in the Pacific Ocean. Its area reaches 8.5 million km² with a population of about 45 million.",
-      "geo_p1": "Oceania is divided into four subregions: Australasia (Australia, New Zealand, Papua New Guinea), Melanesia (Fiji, Solomon Islands, Vanuatu, etc.), Micronesia (Palau, Micronesia, Marshall Islands, etc.) and Polynesia (Samoa, Tonga, French Polynesia, etc.).",
-      "geo_p2": "Australia is the largest country in Oceania and the sixth largest in the world (7.7 million km²). It is the only country to occupy an entire continent. Its highest mountain is Kosciuszko (2,228 m).",
-      "geo_p3": "New Zealand consists of two main islands (North and South) and is characterised by volcanoes, fjords and diverse landscapes. Papua New Guinea is the second largest island in the world (after Greenland) and is known for its exceptional biodiversity.",
-      "geo_p4": "Many island nations in Oceania face serious risk from rising sea levels due to climate change. Countries such as Kiribati and the Marshall Islands have an average elevation of just 2 metres above sea level.",
-      "facts": [
-        "Australia is home to 10 of the world's 15 most venomous snakes, as well as unique animals such as the koala, kangaroo and platypus.",
-        "Nauru is the world's smallest island nation (21 km²) and the third smallest country overall.",
-        "New Zealand was the first country in the world to grant women the right to vote, in 1893.",
-        "Kiribati is the only country in the world that lies in all four hemispheres — northern, southern, eastern and western.",
-        "Papua New Guinea is one of the world's most linguistically diverse countries, with over 800 living languages."
-      ]
-    },
-    "antarctica": {
-      "head_title": "Antarctica — Geography & Research Stations | GeoMix",
-      "head_desc": "Learn about Antarctica: territorial claims, research stations, geographic records and the Antarctic Treaty.",
-      "og_title": "Antarctica — Geography & Research Stations | GeoMix",
-      "og_desc": "The continent without countries — territorial claims, records and the Antarctic Treaty.",
-      "intro": "Antarctica is the southernmost continent and the only one without a permanent human population or state. It is covered by a vast ice sheet and hosts the South Pole. Its area reaches 14 million km² — almost one and a half times the size of Europe.",
-      "records_title": "Geographic Records",
-      "treaty_title": "The Antarctic Treaty",
-      "treaty_intro": "In 1959, 12 countries signed the Antarctic Treaty in Washington. Today it has 56 parties. Its key principles:",
-      "treaty_points": [
-        "Antarctica is used exclusively for peaceful purposes — military activities are prohibited.",
-        "Free scientific research and data exchange among all countries.",
-        "Territorial claims are 'frozen' — no new claims are recognised and existing ones are not cancelled.",
-        "Prohibition of nuclear tests and disposal of radioactive waste."
-      ],
-      "claims_title": "Territorial Claims",
-      "claims_subtitle": "Seven countries claim sectors of Antarctica — the claims of Chile, Argentina and Britain overlap. No claim is recognised by most countries of the world.",
-      "stations_title": "Research Stations",
-      "stations_subtitle": "About 70 active stations from ~30 countries operate in Antarctica. In summer (November–February) the population reaches 5,000 people, while in winter it drops to ~1,000.",
-      "facts": [
-        "Antarctica is technically the world's largest desert — it receives less than 200 mm of precipitation per year in its interior.",
-        "In 1969, Argentina sent a pregnant woman to Esperanza base — her son, Emilio Palma, is the first person born in Antarctica.",
-        "More than 400 subglacial lakes are hidden beneath the ice sheet — the largest is Lake Vostok, at a depth of ~4 km.",
-        "If Antarctica's ice sheet melted, global sea levels would rise by ~58 metres.",
-        "Norway claims the largest area — Queen Maud Land makes up about 20% of the continent."
-      ],
-      "col_country": "Country",
-      "col_sector": "Sector",
-      "col_capacity": "Capacity"
-    }
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -342,7 +227,7 @@
     "title": "About GeoMix",
     "intro": "GeoMix is a free, interactive geography platform that helps students, learners and geography enthusiasts learn countries, capitals and flags through games.",
     "what_title": "What is GeoMix?",
-    "what_p1": "GeoMix is an educational tool that combines interactive maps with geography quizzes. You can test your knowledge of the countries of Europe, Asia, Africa, North and South America — as well as the regions and prefectures of Greece.",
+    "what_p1": "GeoMix is an educational tool that combines interactive maps with geography quizzes. You can test your knowledge of the countries of Europe, Asia, Africa, North and South America - as well as the regions and prefectures of Greece.",
     "what_p2": "Each quiz has three play modes: the classic quiz (find the country on the map), reverse mode (choose the correct name or flag from 4 options) and Explore mode (click on each country to see information).",
     "who_title": "Who is it for?",
     "who_item1": "Primary, middle and high school students preparing for geography exams.",
@@ -358,7 +243,7 @@
     "how_step3_desc": "See your score and play again to improve.",
     "why_title": "Why GeoMix?",
     "why_p1": "Unlike static lists or flashcards, GeoMix uses interactive maps to connect each country with its geographic location. Research shows that visual-spatial learning aids long-term retention.",
-    "why_p2": "GeoMix is completely free, requires no registration and works on any device — desktop, tablet or mobile.",
+    "why_p2": "GeoMix is completely free, requires no registration and works on any device - desktop, tablet or mobile.",
     "cta_quiz": "Start the quiz →",
     "cta_contact": "Contact"
   },
@@ -376,7 +261,7 @@
     "faq_a1": "Yes, GeoMix is completely free and requires no registration or account.",
     "faq_q2": "Can I use GeoMix in the classroom?",
     "faq_a2": "Absolutely! GeoMix is designed for educational use. Teachers are free to use it for classroom activities.",
-    "faq_q3": "I found an incorrect answer — what should I do?",
+    "faq_q3": "I found an incorrect answer - what should I do?",
     "faq_a3": "Send us an email at support@geomix.gr with the quiz name and question. We'll fix it as soon as possible.",
     "faq_q4": "Will you add more countries or continents?",
     "faq_a4": "We plan to expand the platform with more quizzes. Send us your suggestions!",
@@ -387,5 +272,38 @@
     "accept": "Accept",
     "reject": "Reject",
     "privacy_link": "Privacy Policy"
+  },
+  "greeceGuess": {
+    "title": "Greece GeoGuessr",
+    "subtitle": "Explore Street View in Greece and click on the map to guess where you are. The closer you are, the more points you score!",
+    "nickname": "Nickname",
+    "nickname_placeholder": "Your name on the leaderboard",
+    "rounds": "Rounds",
+    "start": "Start",
+    "loading": "Loading…",
+    "loading_streetview": "Loading Street View…",
+    "back_home": "← Home",
+    "round": "Round",
+    "click_map": "Click on the map to place your guess",
+    "submit_guess": "Submit guess",
+    "distance": "Distance",
+    "round_score": "Round score",
+    "next_round": "Next round →",
+    "see_results": "See results →",
+    "game_over": "Game over!",
+    "total_distance": "total distance",
+    "leaderboard": "Leaderboard",
+    "leaderboard_hint": "Ranked by score (closer guesses = more points)",
+    "play_again": "Play again",
+    "no_scores": "No scores yet. Be the first!",
+    "error_name": "Nickname must be at least 2 characters",
+    "auth_required": "You must sign in to play",
+    "auth_required_hint": "Sign in with email - 3 games per month",
+    "auth_not_configured": "Sign-in is not configured. Set up Supabase on the frontend.",
+    "quota_exhausted": "Monthly game limit reached (3). Try again next month.",
+    "sign_in": "Sign in",
+    "sign_out": "Sign out",
+    "signed_in": "Signed in",
+    "auth_sent": "We sent a sign-in link to your email"
   }
 }
