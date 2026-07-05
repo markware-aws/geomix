@@ -41,11 +41,6 @@ A highlighted country appears on the map - pick the correct name from four optio
 | **Reverse** | See a highlighted region - pick the correct name or flag |
 | **Explore** | Free-browse mode on Greece maps (no scoring) |
 
-- Greek UI with English toggle (i18next)
-- Mobile-friendly Leaflet maps with fractional zoom (`zoomSnap: 0`)
-- Static export - fast hosting on any CDN
-- Optional Supabase auth for Greece GeoGuessr (3 game starts per month)
-
 ---
 
 ## Tech stack
